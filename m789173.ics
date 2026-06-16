@@ -1,0 +1,995 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME:Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261026T063000Z
+DTEND:20261026T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781508-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261221T063000Z
+DTEND:20261221T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781514-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261228T063000Z
+DTEND:20261228T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781520-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270215T063000Z
+DTEND:20270215T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781526-25)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270329T053000Z
+DTEND:20270329T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781504-31)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:Remarques : Lundi de Pâques \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270405T053000Z
+DTEND:20270405T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781533-32)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270412T053000Z
+DTEND:20270412T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781540-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270517T053000Z
+DTEND:20270517T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781507-38)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:Remarques : Pentecôte \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270705T053000Z
+DTEND:20270705T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781549-45)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270712T053000Z
+DTEND:20270712T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781553-46)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270719T053000Z
+DTEND:20270719T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781560-47)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270726T053000Z
+DTEND:20270726T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781567-48)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261005T113000Z
+DTEND:20261005T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790027-6)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3A-TB
+LOCATION:GC10
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BALSSA
+ Sandra\nGroupe : GC3A-TB\nSalle : GC10\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261012T113000Z
+DTEND:20261012T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790027-7)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3A-TB
+LOCATION:GC11
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BALSSA
+ Sandra\nGroupe : GC3A-TB\nSalle : GC11\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261019T113000Z
+DTEND:20261019T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790027-8)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3A-TB
+LOCATION:GC13
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BALSSA
+ Sandra\nGroupe : GC3A-TB\nSalle : GC13\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261102T123000Z
+DTEND:20261102T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790027-10)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3A-TB
+LOCATION:GC16
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BALSSA
+ Sandra\nGroupe : GC3A-TB\nSalle : GC16\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261109T123000Z
+DTEND:20261109T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790027-11)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3A-TB
+LOCATION:GC20
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BALSSA
+ Sandra\nGroupe : GC3A-TB\nSalle : GC20\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261116T123000Z
+DTEND:20261116T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790027-12)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3A-TB
+LOCATION:GCTP7
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BALSSA
+ Sandra\nGroupe : GC3A-TB\nSalle : GCTP7\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261123T123000Z
+DTEND:20261123T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790027-13)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3A-TB
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BALSSA
+ Sandra\nGroupe : GC3A-TB\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261027T063000Z
+DTEND:20261027T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781509-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261222T063000Z
+DTEND:20261222T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781515-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261229T063000Z
+DTEND:20261229T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781521-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270216T063000Z
+DTEND:20270216T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781527-25)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270406T053000Z
+DTEND:20270406T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781534-32)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270413T053000Z
+DTEND:20270413T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781541-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270706T053000Z
+DTEND:20270706T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781550-45)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270713T053000Z
+DTEND:20270713T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781554-46)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270720T053000Z
+DTEND:20270720T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781561-47)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270727T053000Z
+DTEND:20270727T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781568-48)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261006T113000Z
+DTEND:20261006T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790029-6)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3C-Mix1
+LOCATION:GC13
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C-Mix1\nSalle : GC13\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261013T113000Z
+DTEND:20261013T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790029-7)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3C-Mix1
+LOCATION:GC16
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C-Mix1\nSalle : GC16\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261020T113000Z
+DTEND:20261020T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790029-8)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3C-Mix1
+LOCATION:GC10
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C-Mix1\nSalle : GC10\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261103T123000Z
+DTEND:20261103T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790029-10)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3C-Mix1
+LOCATION:GC11
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C-Mix1\nSalle : GC11\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261110T123000Z
+DTEND:20261110T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790029-11)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3C-Mix1
+LOCATION:GC20
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C-Mix1\nSalle : GC20\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261117T123000Z
+DTEND:20261117T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790029-12)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3C-Mix1
+LOCATION:GCTP7
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C-Mix1\nSalle : GCTP7\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261028T063000Z
+DTEND:20261028T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781510-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261111T063000Z
+DTEND:20261111T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781501-11)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:Remarques : Armistice \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261223T063000Z
+DTEND:20261223T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781516-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261230T063000Z
+DTEND:20261230T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781522-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270217T063000Z
+DTEND:20270217T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781528-25)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270407T053000Z
+DTEND:20270407T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781535-32)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270414T053000Z
+DTEND:20270414T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781542-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270714T053000Z
+DTEND:20270714T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781555-46)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270721T053000Z
+DTEND:20270721T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781562-47)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270728T053000Z
+DTEND:20270728T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781569-48)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260930T060000Z
+DTEND:20260930T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790028-5)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3B-TP
+LOCATION:GC10
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : COUDERC
+ Celine\nGroupe : GC3B-TP\nSalle : GC10\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261007T060000Z
+DTEND:20261007T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790028-6)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3B-TP
+LOCATION:GC11
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : COUDERC
+ Celine\nGroupe : GC3B-TP\nSalle : GC11\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261014T060000Z
+DTEND:20261014T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790028-7)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3B-TP
+LOCATION:GC13
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : COUDERC
+ Celine\nGroupe : GC3B-TP\nSalle : GC13\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261021T060000Z
+DTEND:20261021T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790028-8)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3B-TP
+LOCATION:GC16
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : COUDERC
+ Celine\nGroupe : GC3B-TP\nSalle : GC16\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261104T070000Z
+DTEND:20261104T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790028-10)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3B-TP
+LOCATION:GC20
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : COUDERC
+ Celine\nGroupe : GC3B-TP\nSalle : GC20\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261118T070000Z
+DTEND:20261118T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790028-12)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3B-TP
+LOCATION:GCTP7
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : COUDERC
+ Celine\nGroupe : GC3B-TP\nSalle : GCTP7\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261125T070000Z
+DTEND:20261125T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790028-13)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3B-TP
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : COUDERC
+ Celine\nGroupe : GC3B-TP\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261104T123000Z
+DTEND:20261104T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790030-10)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3C-Mix1
+LOCATION:GC13
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C-Mix1\nSalle : GC13\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261029T063000Z
+DTEND:20261029T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781511-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261224T063000Z
+DTEND:20261224T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781517-17)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261231T063000Z
+DTEND:20261231T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781523-18)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270218T063000Z
+DTEND:20270218T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781529-25)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270408T053000Z
+DTEND:20270408T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781536-32)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270415T053000Z
+DTEND:20270415T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781543-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270506T053000Z
+DTEND:20270506T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781506-36)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:Remarques : Ascension \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270715T053000Z
+DTEND:20270715T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781556-46)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270722T053000Z
+DTEND:20270722T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781563-47)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270729T053000Z
+DTEND:20270729T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781570-48)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261001T060000Z
+DTEND:20261001T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790031-5)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3D--Mix2
+LOCATION:GC10
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC3D--Mix2\nSalle : GC10\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261008T060000Z
+DTEND:20261008T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790031-6)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3D--Mix2
+LOCATION:GC11
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC3D--Mix2\nSalle : GC11\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261022T060000Z
+DTEND:20261022T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790031-8)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3D--Mix2
+LOCATION:GC16
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC3D--Mix2\nSalle : GC16\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261105T070000Z
+DTEND:20261105T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790031-10)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3D--Mix2
+LOCATION:GC13
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC3D--Mix2\nSalle : GC13\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261112T070000Z
+DTEND:20261112T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790031-11)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3D--Mix2
+LOCATION:GCTP7
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC3D--Mix2\nSalle : GCTP7\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261119T070000Z
+DTEND:20261119T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790031-12)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3D--Mix2
+LOCATION:GC20
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC3D--Mix2\nSalle : GC20\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261030T063000Z
+DTEND:20261030T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781512-9)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261225T063000Z
+DTEND:20261225T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781502-17)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:Remarques : Noël \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270101T063000Z
+DTEND:20270101T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781503-18)
+SUMMARY:Ferié - 
+LOCATION:
+DESCRIPTION:Remarques : Jour de l'an \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270219T063000Z
+DTEND:20270219T200000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781530-25)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270409T053000Z
+DTEND:20270409T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781537-32)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270416T053000Z
+DTEND:20270416T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781544-33)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270507T053000Z
+DTEND:20270507T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781547-36)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270716T053000Z
+DTEND:20270716T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781557-46)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270723T053000Z
+DTEND:20270723T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781564-47)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270730T053000Z
+DTEND:20270730T190000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (781571-48)
+SUMMARY:Congés - 
+LOCATION:
+DESCRIPTION:Remarques : Congés IUT Etudiants \n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261009T060000Z
+DTEND:20261009T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790032-6)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3D--Mix2
+LOCATION:GC10
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC3D--Mix2\nSalle : GC10\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+END:VCALENDAR

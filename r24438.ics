@@ -1,0 +1,228 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME:Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261109T123000Z
+DTEND:20261109T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789377-11)
+SUMMARY:TD - GC-S1_BC1_R1.06_DESSIN1-TD\, GC1A
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_BC1_R1.06_DESSIN1-TD\nPersonnel : VILLA
+ Marc\nGroupe : GC1A\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261123T123000Z
+DTEND:20261123T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790027-13)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3A-TB
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : BALSSA
+ Sandra\nGroupe : GC3A-TB\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261005T133000Z
+DTEND:20261005T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789281-6)
+SUMMARY:TP - GC-S1_TRA_R1.01_MTUOI_Info-TP\, GC1E2
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_TRA_R1.01_MTUOI_Info-TP\nPersonnel :
+ RANAIVOMANANA Narintsoa\nGroupe : GC1E2\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261110T070000Z
+DTEND:20261110T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789387-11)
+SUMMARY:TD - GC-S1_BC1_R1.06_DESSIN1-TD\, GC1G
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_BC1_R1.06_DESSIN1-TD\nPersonnel : GALUPPO
+ Jean-Pierre\nGroupe : GC1G\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260929T113000Z
+DTEND:20260929T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790143-5)
+SUMMARY:TP - GC-S3_BC3_R3.10_PEB1-TP\, GC3D2--Mix2
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S3_BC3_R3.10_PEB1-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC3D2--Mix2\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261006T113000Z
+DTEND:20261006T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790043-6)
+SUMMARY:TD - GC-S3_BC2_R3.06_TTP3-TD\, GC3B-TP
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S3_BC2_R3.06_TTP3-TD\nPersonnel : BERTRAND
+ Jean-Louis\nGroupe : GC3B-TP\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261117T123000Z
+DTEND:20261117T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789798-12)
+SUMMARY:TP - GC-S1_SAE1.04_BC3_MODELRES-TP\, GC1D2
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_SAE1.04_BC3_MODELRES-TP\nPersonnel :
+ Intervenant non identifie\nGroupe : GC1D2\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261208T123000Z
+DTEND:20261208T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789273-15)
+SUMMARY:TP - GC-S1_TRA_R1.01_MTUOI_Info-TP\, GC1B2
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_TRA_R1.01_MTUOI_Info-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1B2\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20270105T123000Z
+DTEND:20270105T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789843-19)
+SUMMARY:TP - GC-S1_SAE1.05_BC4_DOS-TP\, GC1C2
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_SAE1.05_BC4_DOS-TP\nPersonnel : BOUTALEB
+ Mohamed\nGroupe : GC1C2\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261124T123000Z
+DTEND:20261124T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790305-13)
+SUMMARY:TP - GC-S3_BC3_SAE3.3_OSSLEGERE-TP\, GC3D1--Mix2
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S3_BC3_SAE3.3_OSSLEGERE-TP\nPersonnel : BERTRAND
+ Jean-Louis\nGroupe : GC3D1--Mix2\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261215T123000Z
+DTEND:20261215T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789709-16)
+SUMMARY:TP - GC-S1_SAE1.02_BC2_PROJOA-TP\, GC1A1
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_SAE1.02_BC2_PROJOA-TP\nPersonnel : COUDERC
+ Celine\nGroupe : GC1A1\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261208T143000Z
+DTEND:20261208T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789710-15)
+SUMMARY:TP - GC-S1_SAE1.02_BC2_PROJOA-TP\, GC1A2
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_SAE1.02_BC2_PROJOA-TP\nPersonnel : COUDERC
+ Celine\nGroupe : GC1A2\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261125T070000Z
+DTEND:20261125T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790028-13)
+SUMMARY:TD - GC-S3_BC1_R3.04_TAB1-TD\, GC3B-TP
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S3_BC1_R3.04_TAB1-TD\nPersonnel : COUDERC
+ Celine\nGroupe : GC3B-TP\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261014T060000Z
+DTEND:20261014T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790464-7)
+SUMMARY:TD - GC-S5_BC1_R5.06_BIM-TD\, GC5C-BEC
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S5_BC1_R5.06_BIM-TD\nPersonnel : BORIN
+ Vincent\nGroupe : GC5C-BEC\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261118T080000Z
+DTEND:20261118T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (792771-12)
+SUMMARY:TP - GC-S1_SAE1.05_BC4_DOS-TP\, GC1D1
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_SAE1.05_BC4_DOS-TP\nPersonnel : GALUPPO
+ Jean-Pierre\nGroupe : GC1D1\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261119T070000Z
+DTEND:20261119T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789382-12)
+SUMMARY:TD - GC-S1_BC1_R1.06_DESSIN1-TD\, GC1D
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_BC1_R1.06_DESSIN1-TD\nPersonnel : ESCUDIER
+ Leonore\nGroupe : GC1D\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261120T123000Z
+DTEND:20261120T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789385-12)
+SUMMARY:TD - GC-S1_BC1_R1.06_DESSIN1-TD\, GC1F
+LOCATION:GCTP5
+DESCRIPTION:Matière : GC-S1_BC1_R1.06_DESSIN1-TD\nPersonnel : COUDERC
+ Celine\nGroupe : GC1F\nSalle : GCTP5\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+END:VCALENDAR

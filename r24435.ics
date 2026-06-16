@@ -1,0 +1,735 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME:Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261005T070000Z
+DTEND:20261005T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789558-6)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1A2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1A2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261019T070000Z
+DTEND:20261019T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789558-8)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1A2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1A2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261116T080000Z
+DTEND:20261116T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789558-12)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1A2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1A2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261123T080000Z
+DTEND:20261123T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789558-13)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1A2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1A2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261012T070000Z
+DTEND:20261012T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789557-7)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1A1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1A1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261102T080000Z
+DTEND:20261102T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789557-10)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1A1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1A1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261130T080000Z
+DTEND:20261130T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789557-14)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1A1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1A1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261207T080000Z
+DTEND:20261207T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789557-15)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1A1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1A1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261005T113000Z
+DTEND:20261005T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789562-6)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1B2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1B2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261019T113000Z
+DTEND:20261019T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789562-8)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1B2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1B2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261012T113000Z
+DTEND:20261012T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789560-7)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1B1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : CAGNON
+ Hugo\nGroupe : GC1B1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261102T123000Z
+DTEND:20261102T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789559-10)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1B1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1B1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261123T123000Z
+DTEND:20261123T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789559-13)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1B1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1B1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261207T123000Z
+DTEND:20261207T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789559-15)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1B1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1B1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261116T123000Z
+DTEND:20261116T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789561-12)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1B2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1B2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261130T123000Z
+DTEND:20261130T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789561-14)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1B2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1B2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261006T113000Z
+DTEND:20261006T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789570-6)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1F2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : VERDIER
+ Thomas\nGroupe : GC1F2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261020T113000Z
+DTEND:20261020T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789570-8)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1F2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : VERDIER
+ Thomas\nGroupe : GC1F2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261117T123000Z
+DTEND:20261117T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789570-12)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1F2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : VERDIER
+ Thomas\nGroupe : GC1F2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261201T123000Z
+DTEND:20261201T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789570-14)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1F2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : VERDIER
+ Thomas\nGroupe : GC1F2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261013T113000Z
+DTEND:20261013T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789569-7)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1F1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : VERDIER
+ Thomas\nGroupe : GC1F1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261103T123000Z
+DTEND:20261103T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789569-10)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1F1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : VERDIER
+ Thomas\nGroupe : GC1F1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261124T123000Z
+DTEND:20261124T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789569-13)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1F1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : VERDIER
+ Thomas\nGroupe : GC1F1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261208T123000Z
+DTEND:20261208T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789569-15)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1F1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : VERDIER
+ Thomas\nGroupe : GC1F1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261007T070000Z
+DTEND:20261007T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789564-6)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1C2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC1C2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261021T070000Z
+DTEND:20261021T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789564-8)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1C2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC1C2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261125T080000Z
+DTEND:20261125T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789564-13)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1C2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC1C2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261209T080000Z
+DTEND:20261209T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789564-15)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1C2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC1C2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261014T070000Z
+DTEND:20261014T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789563-7)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1C1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC1C1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261104T080000Z
+DTEND:20261104T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789563-10)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1C1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC1C1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261202T080000Z
+DTEND:20261202T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789563-14)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1C1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC1C1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261216T080000Z
+DTEND:20261216T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789563-16)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1C1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : PATAPY
+ Cedric\nGroupe : GC1C1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261007T113000Z
+DTEND:20261007T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789566-6)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1D2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1D2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261021T113000Z
+DTEND:20261021T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789566-8)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1D2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1D2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261125T123000Z
+DTEND:20261125T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789566-13)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1D2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1D2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261209T123000Z
+DTEND:20261209T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789566-15)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1D2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1D2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261014T113000Z
+DTEND:20261014T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789565-7)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1D1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1D1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261104T123000Z
+DTEND:20261104T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789565-10)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1D1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1D1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261202T123000Z
+DTEND:20261202T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789565-14)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1D1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1D1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261216T123000Z
+DTEND:20261216T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789565-16)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1D1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1D1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261008T070000Z
+DTEND:20261008T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789572-6)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1G2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1G2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261105T080000Z
+DTEND:20261105T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789572-10)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1G2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1G2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261126T080000Z
+DTEND:20261126T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789572-13)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1G2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1G2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261210T080000Z
+DTEND:20261210T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789572-15)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1G2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1G2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261022T070000Z
+DTEND:20261022T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789571-8)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1G1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1G1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261112T080000Z
+DTEND:20261112T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789571-11)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1G1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1G1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261203T080000Z
+DTEND:20261203T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789571-14)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1G1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1G1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261217T080000Z
+DTEND:20261217T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789571-16)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1G1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : AUGER
+ Emilie\nGroupe : GC1G1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261009T113000Z
+DTEND:20261009T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789568-6)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1E2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1E2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261023T113000Z
+DTEND:20261023T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789568-8)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1E2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1E2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261120T123000Z
+DTEND:20261120T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789568-12)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1E2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1E2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261204T123000Z
+DTEND:20261204T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789568-14)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1E2
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1E2\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261016T113000Z
+DTEND:20261016T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789567-7)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1E1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1E1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261106T123000Z
+DTEND:20261106T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789567-10)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1E1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1E1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261127T123000Z
+DTEND:20261127T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789567-13)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1E1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1E1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261211T123000Z
+DTEND:20261211T153000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (789567-15)
+SUMMARY:TP - GC-S1_BC5_R1.13_FCB-TP\, GC1E1
+LOCATION:GCTP2 mach thermiques
+DESCRIPTION:Matière : GC-S1_BC5_R1.13_FCB-TP\nPersonnel : BERNARD
+ Caroline\nGroupe : GC1E1\nSalle : GCTP2 mach thermiques\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+END:VCALENDAR

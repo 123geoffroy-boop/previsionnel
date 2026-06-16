@@ -1,0 +1,527 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//www.celcat.fr//NONSGML CreateICSFiles//FR
+METHOD:PUBLISH
+X-WR-CALNAME:Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260921T070000Z
+DTEND:20260921T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790189-4)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3B1-TP
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3B1-TP\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260928T070000Z
+DTEND:20260928T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790189-5)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3B1-TP
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3B1-TP\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261005T070000Z
+DTEND:20261005T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790189-6)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3B1-TP
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3B1-TP\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260921T070000Z
+DTEND:20260921T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790192-4)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3B2-TP
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3B2-TP\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260928T070000Z
+DTEND:20260928T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790192-5)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3B2-TP
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3B2-TP\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261005T070000Z
+DTEND:20261005T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790192-6)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3B2-TP
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3B2-TP\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260914T113000Z
+DTEND:20260914T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790195-3)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3C1--Mix1
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C1--Mix1\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260921T113000Z
+DTEND:20260921T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790195-4)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3C1--Mix1
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C1--Mix1\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260928T113000Z
+DTEND:20260928T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790195-5)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3C1--Mix1
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C1--Mix1\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261005T113000Z
+DTEND:20261005T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790195-6)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3C1--Mix1
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C1--Mix1\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260914T113000Z
+DTEND:20260914T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790197-3)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3C2--Mix1
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C2--Mix1\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260921T113000Z
+DTEND:20260921T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790197-4)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3C2--Mix1
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C2--Mix1\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260928T113000Z
+DTEND:20260928T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790197-5)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3C2--Mix1
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C2--Mix1\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261005T113000Z
+DTEND:20261005T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790197-6)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3C2--Mix1
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C2--Mix1\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261102T123000Z
+DTEND:20261102T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790199-10)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3D1--Mix2
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : KLYSZ
+ Gilles\nGroupe : GC3D1--Mix2\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261102T123000Z
+DTEND:20261102T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790201-10)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3D2--Mix2
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3D2--Mix2\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261103T070000Z
+DTEND:20261103T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790185-10)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3A1-TB
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : KLYSZ
+ Gilles\nGroupe : GC3A1-TB\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261103T070000Z
+DTEND:20261103T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790187-10)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3A2-TB
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3A2-TB\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260915T070000Z
+DTEND:20260915T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790200-3)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3D1--Mix2
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : KLYSZ
+ Gilles\nGroupe : GC3D1--Mix2\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260922T070000Z
+DTEND:20260922T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790200-4)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3D1--Mix2
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : KLYSZ
+ Gilles\nGroupe : GC3D1--Mix2\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260929T070000Z
+DTEND:20260929T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790200-5)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3D1--Mix2
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : KLYSZ
+ Gilles\nGroupe : GC3D1--Mix2\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261006T070000Z
+DTEND:20261006T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790200-6)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3D1--Mix2
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : KLYSZ
+ Gilles\nGroupe : GC3D1--Mix2\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260915T070000Z
+DTEND:20260915T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790202-3)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3D2--Mix2
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3D2--Mix2\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260922T070000Z
+DTEND:20260922T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790202-4)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3D2--Mix2
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3D2--Mix2\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260929T070000Z
+DTEND:20260929T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790202-5)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3D2--Mix2
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3D2--Mix2\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261006T070000Z
+DTEND:20261006T100000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790202-6)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3D2--Mix2
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3D2--Mix2\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261103T123000Z
+DTEND:20261103T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790190-10)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3B1-TP
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3B1-TP\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261103T123000Z
+DTEND:20261103T163000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790193-10)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3B2-TP
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3B2-TP\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261104T070000Z
+DTEND:20261104T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790196-10)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3C1--Mix1
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C1--Mix1\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261104T070000Z
+DTEND:20261104T110000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790198-10)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3C2--Mix1
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3C2--Mix1\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261007T113000Z
+DTEND:20261007T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790191-6)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3B1-TP
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3B1-TP\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261007T113000Z
+DTEND:20261007T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790194-6)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3B2-TP
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3B2-TP\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260918T113000Z
+DTEND:20260918T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790186-3)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3A1-TB
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : KLYSZ
+ Gilles\nGroupe : GC3A1-TB\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260925T113000Z
+DTEND:20260925T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790186-4)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3A1-TB
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : KLYSZ
+ Gilles\nGroupe : GC3A1-TB\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261002T113000Z
+DTEND:20261002T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790186-5)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3A1-TB
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : KLYSZ
+ Gilles\nGroupe : GC3A1-TB\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261009T113000Z
+DTEND:20261009T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790186-6)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3A1-TB
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : KLYSZ
+ Gilles\nGroupe : GC3A1-TB\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260918T113000Z
+DTEND:20260918T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790188-3)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3A2-TB
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3A2-TB\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20260925T113000Z
+DTEND:20260925T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790188-4)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3A2-TB
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3A2-TB\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261002T113000Z
+DTEND:20261002T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790188-5)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3A2-TB
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3A2-TB\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260616T133600Z
+DTSTART:20261009T113000Z
+DTEND:20261009T143000Z
+UID:CELCAT - Emploi du temps Ã‰quipement - VidÃ©o-projecteur -
+ DÃ©partement GÃ©nie Civil (790188-6)
+SUMMARY:TP - GC-S3_BC5_R3.12_GTP-TP\, GC3A2-TB
+LOCATION:GC Atelier
+DESCRIPTION:Matière : GC-S3_BC5_R3.12_GTP-TP\nPersonnel : Intervenant non
+ identifie\nGroupe : GC3A2-TB\nSalle : GC Atelier\n
+CATEGORIES:CELCAT Timetabler (vcal) - Emploi du temps Ã‰quipement -
+ VidÃ©o-projecteur - DÃ©partement GÃ©nie Civil
+END:VEVENT
+END:VCALENDAR
